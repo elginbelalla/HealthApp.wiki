@@ -24,7 +24,7 @@ The admin serves for the verification of doctors, has access to all comments and
 
 ## **2. Duties for this week**
 
-_Project manager_
+_Project manager (Elgin Belalla)_
 
 * must re-discuss with the programmers the updated project idea, so they have a clear understanding of the time and complexity of the project.
 * must assign the tasks for each team member for the given week.
@@ -32,7 +32,7 @@ _Project manager_
 * must develop the Gantt chart for the upcoming weeks up to the end of the project with business analyst.
 
 
-_Business analyst_
+_Business analyst (Noah Pacuku)_
 
 * Must re-explain to the professor every detail of the project. The functionalities of the project must be clear when explained to the professor, so we do not have any further issues.
 * Should work with project manager on the Gantt chart development.
@@ -41,19 +41,19 @@ _Business analyst_
 _Programmer (Back End)_
 
 * Must restart designing the UML diagrams for the application. We will focus on the use case diagrams for this task.
-* Programmer 1: Use cases for guest, client, admin.
-* Programmer 2: Use cases for doctor, clinic.
+* Programmer 1 _(Eno Bendi)_: Use cases for guest, client, admin.
+* Programmer 2 _(Huerta Kalaci)_: Use cases for doctor, clinic.
 * After the use cases are finished, must restart with designing the database.
 
 
 _UX/UI (Front End)_
 
 * Must start with designing the visual aspect of how the web application will look.
-* Front end 1: visual presentation of guest, client, admin
-* Front end 2: visual presentation of pages for doctor, clinic.
+* Front end 1 _(Xhesi Baze)_: visual presentation of guest, client, admin
+* Front end 2 _(Aurora Mana)_: visual presentation of pages for doctor, clinic.
 * After the visual representation is finished, must start with the conversion from image to code.
 
-_System analyst_
+_System analyst (Antea Toska)_
 * Must install all the new necessary libraries that programmers need, for the re-development of the project.
 
 
@@ -68,3 +68,14 @@ _System analyst_
 ## **4. Gantt Chart**
 
 ![image](https://github.com/elginbelalla/HealthApp/assets/102756133/284db4d7-71cc-4255-8b39-2bd60faa529f)
+
+***
+
+## **5. UML Diagrams**
+
+insert link/links here
+
+***
+## **6. UX/UI Designs**
+
+insert link/links here
