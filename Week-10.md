@@ -10,7 +10,7 @@ _Project manager (Elgin Belalla)_
 
 _Software Tester (Noah Pacuku)_
 * at this point the business analyst will start working on testing the pages already finished by both front and back end developers. In this case will test the sign-up and guest page.
-* will help back-end programmers with their duties whenever they need help.
+* will help programmers with their duties whenever they need help.
  
 ***
 
@@ -26,5 +26,5 @@ _UX/UI (Front End) (Aurora Mana, Xhesi Baze)_
 ***
 
 _System analyst (Antea Toska)_
-* will help back-end programmers with their duties whenever they need help.
+* will help programmers with their duties whenever they need help.
 * will continue to research and work on sending the app online.
