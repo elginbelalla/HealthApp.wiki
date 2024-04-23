@@ -26,3 +26,9 @@ _UX/UI (Front End) (Aurora Mana, Xhesi Baze)_
 _System analyst (Antea Toska)_
 * will help back-end programmers with their duties whenever they need help.
 * will start the research and work of eventually sending the app online.
+
+
+***
+_PROJECT ACTIVITY PLANNING DIAGRAM_
+
+![image](https://github.com/elginbelalla/HealthApp/assets/102756133/aaf352b4-6d3f-4c30-9803-54010b36c42a)
