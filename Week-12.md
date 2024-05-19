@@ -14,7 +14,7 @@ _Software Tester (Noah Pacuku)_
 
 _Programmers (Back End)_
 * Programmer 1 (Eno Bendi): Working full stack, will give the back end controllers a push to completion for the app.
-* Programmer 2 (Huerta Kalaci): Work on the functionalities of administrator pages.
+* Programmer 2 (Huerta Kalaci): Work on developing the functionalities of the administrator pages.
 
 ***
 
