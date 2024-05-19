@@ -31,20 +31,23 @@ _Project manager (Elgin Belalla)_
 * must re-calculate the cost of the app after discussing with the business analyst and the professor.
 * must develop the Gantt chart for the upcoming weeks up to the end of the project with business analyst.
 
+***
 
 _Business analyst (Noah Pacuku)_
 
 * Must re-explain to the professor every detail of the project. The functionalities of the project must be clear when explained to the professor, so we do not have any further issues.
 * Should work with project manager on the Gantt chart development.
 
+***
 
-_Programmer (Back End)_
+_Programmers (Back End)_
 
 * Must restart designing the UML diagrams for the application. We will focus on the use case diagrams for this task.
 * Programmer 1 _(Eno Bendi)_: Use cases for guest, client, admin.
 * Programmer 2 _(Huerta Kalaci)_: Use cases for doctor, clinic.
 * After the use cases are finished, must restart with designing the database.
 
+***
 
 _UX/UI (Front End)_
 
@@ -52,6 +55,8 @@ _UX/UI (Front End)_
 * Front end 1 _(Xhesi Baze)_: visual presentation of guest, client, admin
 * Front end 2 _(Aurora Mana)_: visual presentation of pages for doctor, clinic.
 * After the visual representation is finished, must start with the conversion from image to code.
+
+***
 
 _System analyst (Antea Toska)_
 * Must install all the new necessary libraries that programmers need, for the re-development of the project.
