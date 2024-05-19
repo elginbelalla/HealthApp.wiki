@@ -1,4 +1,4 @@
-## MIDTERM WEEKS
+## Midterm Weeks
 
 ***
 
