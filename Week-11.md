@@ -16,12 +16,12 @@ _Software Tester (Noah Pacuku)_
 
 _Programmers (Back End)_
 * programmer 1 (Eno Bendi): Working full stack, will continue developing and intertwining the project to give it a push and start to work on back end controllers for the app.
-* programmer 2 (Huerta Kalaci): will focus on remaining functionalities of the dashboard, and will help the other programmer with working on the clinic page.
+* programmer 2 (Huerta Kalaci): Will focus on completing the remaining functionalities of the doctor page.
 
 ***
 
 _UX/UI (Front End) (Aurora Mana, Xhesi Baze)_
-* Wrap up the front-end aspect of doctor and logged-in client pages to start working on the clinic pages afterwards.
+* Wrap up the front-end aspect of doctor and logged-in client pages to start working on the administrator pages afterwards.
 
 ***
 
