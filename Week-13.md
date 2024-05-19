@@ -4,12 +4,12 @@ _This week we attempt to wrap up and finalize the project, getting it as ready a
 
 _Project manager (Elgin Belalla)_
 * Must assign the tasks for each team member for the given week.
-* Create a template relation document, that each member must fulfill with their personal info and duties completed throughout the project duration to submit in the end.
+* Create a template for a relation document, that each member must fill with their personal information and duties completed throughout the project duration to submit by the end.
 
 ***
 
 _Software Tester (Noah Pacuku)_
-* Finish testing the administrator pages.
+* Test all the completed administrator pages and work along with the programmers to test the developing functionalities as they progress.
 
 ***
 
