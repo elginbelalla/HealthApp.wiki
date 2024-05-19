@@ -1,4 +1,4 @@
-## **1. Understanding the subject / goal**
+## **Understanding the subject & goal**
 
 ***
 
